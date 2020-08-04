@@ -12,7 +12,7 @@ $AllOffenders = foreach ($OffendingApp in $3rdPartyApps) {
     $result | Add-Member -MemberType NoteProperty -Name 'Application' -Value $OffendingApp.name
     $result
 }
-# Then there are various was to filter this data. For example:
+# Then there are various ways to filter this data. For example:
 
 # To group the data by application
 $AllOffenders | Group-Object Application
